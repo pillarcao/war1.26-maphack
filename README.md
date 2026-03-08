@@ -20,6 +20,7 @@ A DLL injection tool that reveals the full map in Warcraft III, removing fog of 
 
 - **Full Map Visibility** — See the entire map without fog restrictions
 - **Unit Visibility** — All enemy units become visible on the minimap
+- **Online & LAN Support** — Fully tested and works perfectly on **GameRanger**, Radmin VPN, and local LAN games.
 - **Cross-Architecture Support** — Works with both 32-bit and 64-bit systems
 - **Auto-Detection** — Automatically finds the running `war3.exe` process
 - **Color-Coded Output** — Beautiful console UI with status indicators
